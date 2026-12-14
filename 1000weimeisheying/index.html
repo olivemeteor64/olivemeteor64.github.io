@@ -1,0 +1,877 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1000唯美摄影专家_人像写真拍摄_唯美风光摄影工作室</title>
+<meta name="description" content="1000唯美摄影专家专注人像写真与唯美风光摄影，提供定制拍摄、选片修图、外景跟拍与作品赏析，用光影记录每个动人瞬间。">
+<meta name="keywords" content="1000唯美摄影专家,唯美摄影,人像写真,风光摄影,摄影工作室">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --c-main:#3f6f8f;
+  --c-main-deep:#2c5269;
+  --c-accent:#d98f6a;
+  --c-accent-soft:#f3ded1;
+  --c-ink:#22303a;
+  --c-ink-soft:#54656f;
+  --c-line:#dbe4e9;
+  --c-bg:#f7fafb;
+  --c-card:#ffffff;
+  --c-mint:#eaf3f5;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(34,48,58,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--c-ink);
+  background:var(--c-bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--c-main-deep);text-decoration:none;transition:color .25s}
+a:hover,a:focus{color:var(--c-accent)}
+ul{list-style:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--c-accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+
+/* 顶部公告 */
+.topbar{background:var(--c-main-deep);color:#e8f1f5;font-size:.82rem;text-align:center;padding:.45rem 1rem;letter-spacing:.02em}
+.topbar span{color:var(--c-accent-soft)}
+
+/* 导航 */
+header.site-head{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--c-line)}
+.nav-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.18rem;color:var(--c-ink);letter-spacing:.03em;white-space:nowrap}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--c-main),var(--c-accent));display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;flex:none}
+.logo b{color:var(--c-main-deep)}
+nav.main-nav{margin-left:auto}
+nav.main-nav ul{display:flex;gap:.3rem;flex-wrap:wrap}
+nav.main-nav a{display:block;padding:.45rem .72rem;border-radius:8px;font-size:.94rem;color:var(--c-ink-soft);font-weight:500}
+nav.main-nav a:hover,nav.main-nav a:focus{background:var(--c-mint);color:var(--c-main-deep)}
+.nav-cta{background:var(--c-accent);color:#fff!important;padding:.5rem 1.05rem;border-radius:999px;font-size:.9rem;font-weight:600;white-space:nowrap}
+.nav-cta:hover{background:#c87a52;color:#fff}
+.menu-btn{display:none;width:42px;height:42px;border-radius:10px;border:1px solid var(--c-line);font-size:1.25rem;line-height:1;color:var(--c-main-deep)}
+
+/* Hero */
+.hero{position:relative;min-height:78vh;display:flex;align-items:center;color:#fff;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:url("https://images.unsplash.com/photo-1452587925148-ce544e77e70d?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;transform:scale(1.02)}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(20,42,56,.86) 0%,rgba(28,58,74,.62) 48%,rgba(28,58,74,.25) 100%)}
+.hero .wrap{position:relative;z-index:2;padding:5.5rem 0 4.5rem}
+.hero-tag{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);color:#f4e3d8;padding:.3rem 1rem;border-radius:999px;font-size:.82rem;letter-spacing:.12em;margin-bottom:1.3rem}
+.hero h1{font-size:clamp(1.95rem,4.6vw,3.35rem);line-height:1.24;font-weight:800;letter-spacing:.01em;max-width:20em;text-shadow:0 2px 18px rgba(0,0,0,.25)}
+.hero h1 em{font-style:normal;color:#f6c9ac}
+.hero p.lead{margin-top:1.15rem;max-width:34em;color:#e4eef3;font-size:clamp(.95rem,1.5vw,1.08rem)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
+.btn{display:inline-flex;align-items:center;gap:.45rem;padding:.78rem 1.7rem;border-radius:999px;font-weight:600;font-size:.95rem;transition:transform .22s,background .22s,box-shadow .22s;border:1px solid transparent}
+.btn-primary{background:var(--c-accent);color:#fff;box-shadow:0 10px 24px rgba(217,143,106,.35)}
+.btn-primary:hover{background:#c87a52;transform:translateY(-2px);color:#fff}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);color:#fff}
+.hero-stats{display:flex;flex-wrap:wrap;gap:2.4rem;margin-top:3.1rem}
+.hero-stats div strong{display:block;font-size:1.7rem;color:#fff;font-weight:800;letter-spacing:.02em}
+.hero-stats div span{font-size:.82rem;color:#c8dae3;letter-spacing:.06em}
+
+/* 通用 section */
+section{padding:4.4rem 0}
+.sec-head{max-width:44em;margin-bottom:2.4rem}
+.sec-eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.2em;color:var(--c-accent);font-weight:700;margin-bottom:.5rem}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,2rem);font-weight:800;letter-spacing:.01em;line-height:1.35;color:var(--c-ink)}
+.sec-head h2::after{content:"";display:block;width:52px;height:3px;border-radius:2px;background:linear-gradient(90deg,var(--c-main),var(--c-accent));margin-top:.8rem}
+.sec-head p{margin-top:.9rem;color:var(--c-ink-soft);font-size:.98rem}
+
+/* 关于 */
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center}
+.about-text p{margin-bottom:1rem;color:var(--c-ink-soft);font-size:.98rem}
+.about-text p strong{color:var(--c-main-deep)}
+.about-points{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:1.6rem}
+.about-points li{background:var(--c-card);border:1px solid var(--c-line);border-radius:var(--radius);padding:.95rem 1.05rem;font-size:.9rem;color:var(--c-ink-soft)}
+.about-points li b{display:block;color:var(--c-main-deep);font-size:1.02rem;margin-bottom:.15rem}
+.about-media{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.about-media img{width:100%;aspect-ratio:4/3.2;object-fit:cover;transition:transform .6s}
+.about-media:hover img{transform:scale(1.04)}
+.about-media figcaption{position:absolute;left:0;right:0;bottom:0;padding:1.4rem 1.1rem .9rem;color:#fff;font-size:.85rem;background:linear-gradient(transparent,rgba(18,36,46,.82))}
+
+/* 服务/产品 */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.svc-card{background:var(--c-card);border:1px solid var(--c-line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .26s,box-shadow .26s,border-color .26s}
+.svc-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c3d5de}
+.svc-card figure{overflow:hidden}
+.svc-card figure img{width:100%;aspect-ratio:16/10.5;object-fit:cover;transition:transform .55s}
+.svc-card:hover figure img{transform:scale(1.06)}
+.svc-body{padding:1.3rem 1.25rem 1.5rem;display:flex;flex-direction:column;flex:1}
+.svc-body h3{font-size:1.1rem;color:var(--c-ink);margin-bottom:.5rem;font-weight:700}
+.svc-body p{font-size:.9rem;color:var(--c-ink-soft);flex:1}
+.svc-meta{display:flex;justify-content:space-between;align-items:center;margin-top:1rem;padding-top:.85rem;border-top:1px dashed var(--c-line);font-size:.85rem}
+.svc-meta .price{color:var(--c-accent);font-weight:700}
+.svc-meta .price small{color:var(--c-ink-soft);font-weight:400}
+.tag{display:inline-block;background:var(--c-mint);color:var(--c-main-deep);font-size:.74rem;padding:.15rem .6rem;border-radius:999px;margin-right:.3rem}
+
+/* 作品筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.8rem}
+.filter-bar button{padding:.42rem 1.1rem;border-radius:999px;border:1px solid var(--c-line);background:#fff;font-size:.86rem;color:var(--c-ink-soft);transition:all .2s}
+.filter-bar button:hover{border-color:var(--c-main);color:var(--c-main-deep)}
+.filter-bar button.active{background:var(--c-main-deep);border-color:var(--c-main-deep);color:#fff}
+.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.work-item{position:relative;border-radius:var(--radius);overflow:hidden;background:#d8e3e8;box-shadow:0 2px 10px rgba(34,48,58,.06)}
+.work-item img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .6s,filter .6s}
+.work-item:hover img{transform:scale(1.07)}
+.work-cap{position:absolute;inset:auto 0 0 0;padding:2.2rem 1rem .9rem;background:linear-gradient(transparent,rgba(16,34,44,.85));color:#fff}
+.work-cap h3{font-size:.98rem;font-weight:600}
+.work-cap span{font-size:.78rem;color:#c9dde6;letter-spacing:.05em}
+.work-empty{grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--c-ink-soft);font-size:.95rem;border:1px dashed var(--c-line);border-radius:var(--radius);background:#fff}
+
+/* 团队 */
+.team-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem}
+.team-card{background:var(--c-card);border:1px solid var(--c-line);border-radius:var(--radius);padding:1.5rem 1.2rem;text-align:center;transition:transform .25s,box-shadow .25s}
+.team-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.avatars{width:74px;height:74px;border-radius:50%;overflow:hidden;margin:0 auto .9rem;border:3px solid var(--c-mint)}
+.avatars img{width:100%;height:100%;object-fit:cover}
+.team-card h3{font-size:1.02rem;margin-bottom:.15rem;color:var(--c-ink)}
+.team-card .role{font-size:.8rem;color:var(--c-accent);font-weight:600;letter-spacing:.04em;margin-bottom:.55rem}
+.team-card p{font-size:.85rem;color:var(--c-ink-soft)}
+.bio-btn{margin-top:.85rem;font-size:.8rem;color:var(--c-main-deep);border:1px solid var(--c-line);padding:.25rem .85rem;border-radius:999px;transition:all .2s}
+.bio-btn:hover{background:var(--c-main-deep);color:#fff;border-color:var(--c-main-deep)}
+
+/* 文章/资讯 */
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.news-card{background:#fff;border:1px solid var(--c-line);border-radius:var(--radius);padding:1.4rem 1.35rem;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.news-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.news-card .date{font-size:.78rem;color:var(--c-accent);letter-spacing:.08em;font-weight:600}
+.news-card h3{font-size:1.05rem;margin:.5rem 0 .55rem;line-height:1.5;color:var(--c-ink)}
+.news-card p{font-size:.88rem;color:var(--c-ink-soft);flex:1}
+.news-card .more{margin-top:1rem;font-size:.84rem;color:var(--c-main-deep);font-weight:600}
+
+/* 评价 */
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.review-card{background:var(--c-card);border:1px solid var(--c-line);border-radius:var(--radius);padding:1.6rem 1.4rem;position:relative}
+.review-card::before{content:"“";position:absolute;top:.35rem;right:1.1rem;font-size:3rem;color:var(--c-accent-soft);font-family:Georgia,serif;line-height:1}
+.review-card p{font-size:.92rem;color:var(--c-ink-soft);margin-bottom:1rem}
+.review-user{display:flex;align-items:center;gap:.7rem}
+.review-user img{width:42px;height:42px;border-radius:50%;object-fit:cover}
+.review-user b{display:block;font-size:.9rem;color:var(--c-ink)}
+.review-user span{font-size:.78rem;color:var(--c-ink-soft)}
+
+/* 互动操作 */
+.actions-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.9rem}
+.act-btn{display:inline-flex;align-items:center;gap:.35rem;padding:.4rem 1rem;border-radius:999px;border:1px solid var(--c-line);font-size:.82rem;color:var(--c-ink-soft);background:#fff;transition:all .2s}
+.act-btn:hover{border-color:var(--c-main);color:var(--c-main-deep)}
+.act-btn.on{background:var(--c-accent-soft);border-color:var(--c-accent);color:#a45e3a}
+
+/* FAQ */
+.faq-list{max-width:52em;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--c-line);border-radius:var(--radius);margin-bottom:.85rem;overflow:hidden}
+.faq-q{display:flex;justify-content:space-between;align-items:center;gap:1rem;width:100%;text-align:left;padding:1.05rem 1.3rem;font-size:.97rem;font-weight:600;color:var(--c-ink)}
+.faq-q:hover{color:var(--c-main-deep)}
+.faq-q .ico{flex:none;width:24px;height:24px;border-radius:50%;background:var(--c-mint);color:var(--c-main-deep);display:grid;place-items:center;font-size:.95rem;transition:transform .28s,background .28s}
+.faq-item.open .faq-q .ico{transform:rotate(45deg);background:var(--c-accent);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 1.3rem 1.15rem;font-size:.9rem;color:var(--c-ink-soft)}
+
+/* 订阅/投稿 */
+.cta-band{background:linear-gradient(120deg,var(--c-main-deep),var(--c-main) 60%,#4f8199);color:#fff;border-radius:20px;padding:3rem clamp(1.4rem,4vw,3.4rem);display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.cta-band h2{font-size:clamp(1.3rem,2.4vw,1.8rem);font-weight:800;line-height:1.4}
+.cta-band p{margin-top:.8rem;color:#d7e7ee;font-size:.95rem}
+.sub-form{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1.4rem}
+.sub-form input{flex:1;min-width:180px;padding:.72rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.12);color:#fff;font-size:.9rem}
+.sub-form input::placeholder{color:#c3d9e3}
+.sub-form input:focus{outline:2px solid var(--c-accent-soft);background:rgba(255,255,255,.2)}
+.sub-form button{padding:.72rem 1.4rem;border-radius:999px;background:var(--c-accent);color:#fff;font-weight:600;font-size:.9rem;transition:background .2s}
+.sub-form button:hover{background:#c87a52}
+.sub-feedback{font-size:.85rem;margin-top:.7rem;color:#f6d9c7;min-height:1.2em}
+.cta-media{border-radius:14px;overflow:hidden;box-shadow:0 12px 30px rgba(0,0,0,.22)}
+.cta-media img{width:100%;aspect-ratio:4/3;object-fit:cover}
+
+/* 页脚 */
+footer.site-foot{background:#1e313c;color:#b9ccd6;padding:3.4rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr .8fr .8fr 1fr;gap:2rem}
+.foot-grid h3{color:#fff;font-size:1rem;margin-bottom:1rem;font-weight:700}
+.foot-brand .logo{color:#fff;margin-bottom:.9rem}
+.foot-brand .logo b{color:#f0b995}
+.foot-brand p{font-size:.88rem;color:#a3bac6;max-width:26em}
+.foot-links li{margin-bottom:.55rem}
+.foot-links a{font-size:.88rem;color:#b9ccd6}
+.foot-links a:hover{color:#f0b995}
+.foot-contact li{font-size:.88rem;margin-bottom:.55rem;color:#b9ccd6}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2.6rem;padding-top:1.3rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8fa7b3}
+.foot-bottom a{color:#a3bac6}
+.foot-bottom a:hover{color:#f0b995}
+
+/* 回到顶部 */
+.to-top{position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;background:var(--c-main-deep);color:#fff;display:grid;place-items:center;font-size:1.1rem;box-shadow:0 6px 18px rgba(34,48,58,.28);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:80}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--c-accent);transform:translateY(-3px)}
+
+/* Toast & Modal */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--c-ink);color:#fff;padding:.7rem 1.4rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:120;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{position:fixed;inset:0;background:rgba(20,36,46,.55);display:grid;place-items:center;padding:1.2rem;opacity:0;pointer-events:none;transition:opacity .28s;z-index:110}
+.modal-mask.show{opacity:1;pointer-events:auto}
+.modal{background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.8rem 1.6rem;box-shadow:0 20px 50px rgba(0,0,0,.28);transform:translateY(14px);transition:transform .28s}
+.modal-mask.show .modal{transform:translateY(0)}
+.modal h3{font-size:1.15rem;margin-bottom:.6rem;color:var(--c-ink)}
+.modal p{font-size:.9rem;color:var(--c-ink-soft);margin-bottom:1rem}
+.modal .close-modal{padding:.55rem 1.3rem;border-radius:999px;background:var(--c-main-deep);color:#fff;font-size:.88rem}
+
+@media (max-width:1024px){
+  .about-grid{grid-template-columns:1fr;gap:2rem}
+  .svc-grid,.news-grid,.review-grid{grid-template-columns:repeat(2,1fr)}
+  .work-grid{grid-template-columns:repeat(2,1fr)}
+  .team-grid{grid-template-columns:repeat(2,1fr)}
+  .cta-band{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  section{padding:3.2rem 0}
+  .topbar{font-size:.74rem;padding:.4rem .6rem}
+  .menu-btn{display:grid;place-items:center;margin-left:auto}
+  nav.main-nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--c-line);box-shadow:var(--shadow);display:none;margin:0;padding:.6rem .9rem 1rem}
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:.15rem}
+  nav.main-nav a{padding:.62rem .7rem;font-size:.95rem}
+  .nav-cta{display:none}
+  .hero{min-height:auto}
+  .hero .wrap{padding:3.6rem 0 3rem}
+  .hero-stats{gap:1.4rem;margin-top:2.2rem}
+  .hero-stats div strong{font-size:1.32rem}
+  .about-points{grid-template-columns:1fr}
+  .svc-grid,.work-grid,.team-grid,.news-grid,.review-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr;gap:1.6rem}
+  .cta-band{padding:2.2rem 1.3rem;border-radius:16px}
+  .foot-bottom{flex-direction:column;align-items:flex-start}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">1000唯美摄影专家 · 2026 冬季人像档期开放预约 · 老客户推荐享 <span>专属选片礼遇</span></div>
+
+<header class="site-head">
+  <div class="wrap nav-inner">
+    <a href="#top" class="logo" aria-label="1000唯美摄影专家首页"><span class="logo-mark">1000</span><b>唯美摄影专家</b></a>
+    <button class="menu-btn" id="menuBtn" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#service">拍摄项目</a></li>
+        <li><a href="#works">作品鉴赏</a></li>
+        <li><a href="#team">摄影团队</a></li>
+        <li><a href="#journal">影像手记</a></li>
+        <li><a href="#faq">拍摄问答</a></li>
+        <li><a href="#contact" class="nav-cta">预约咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title" style="padding:0">
+    <div class="hero-bg" role="img" aria-label="唯美摄影专家在自然光下拍摄的人像作品"></div>
+    <div class="wrap">
+      <span class="hero-tag">W E I M E I · P H O T O G R A P H Y</span>
+      <h1 id="hero-title">1000唯美摄影专家<br><em>把光与情绪，留在此刻</em></h1>
+      <p class="lead">从城市街角到山海旷野，我们以自然光为笔、以情绪为底片，为每一个值得被记住的瞬间，制作属于你的唯美影像。人像写真、情侣纪念、风光跟拍与家庭记录，都在一次专注的拍摄中慢慢成形。</p>
+      <div class="hero-actions">
+        <a href="#service" class="btn btn-primary">查看拍摄项目</a>
+        <a href="#works" class="btn btn-ghost">浏览作品集</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>1000+</strong><span>组拍摄方案</span></div>
+        <div><strong>12 年</strong><span>唯美摄影积累</span></div>
+        <div><strong>4.9 / 5</strong><span>客片综合满意度</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">ABOUT US</span>
+        <h2 id="about-title">关于 1000唯美摄影专家</h2>
+        <p>我们相信，唯美不是滤镜，而是一次次对光线、情绪与细节的耐心观察。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p><strong>1000唯美摄影专家</strong>是一支专注于人像与风光表达的摄影团队，长期在城市与自然之间寻找柔和而真实的画面。我们把「唯美摄影」理解为一种克制的审美：不夸张、不堆砌，让被摄者在镜头前保持舒服的状态，再由摄影师把光线安排在恰当的位置。</p>
+          <p>十二年间，团队完成了上千组不同主题的拍摄，从清晨薄雾中的海岸线，到黄昏落满光斑的老街巷，每一次按快门之前，我们都会先花时间和拍摄对象聊天，了解他们希望在照片里留下什么。唯美摄影专家的作品因此少了表演感，多了可被反复翻看的日常温度。</p>
+          <p>拍摄流程清晰透明：前期沟通确定场景与服装方向，拍摄当天由主摄与助理协同完成，后期遵循自然肤色与真实质感的原则进行精修，交付时提供多种尺寸版本，方便收藏与分享。</p>
+          <ul class="about-points">
+            <li><b>自然光优先</b>以真实光线塑造氛围，避免过度硬光。</li>
+            <li><b>场景先行</b>按主题匹配城市、海岸与山林外景。</li>
+            <li><b>情绪引导</b>轻沟通、慢节奏，让表情自然发生。</li>
+            <li><b>精细交付</b>选片、修图、排版一站式完成。</li>
+          </ul>
+          <div class="actions-row">
+            <button class="act-btn" data-like="about"><span class="like-num">318</span> 人觉得专业</button>
+            <button class="act-btn" data-copy>复制本站链接</button>
+          </div>
+        </div>
+        <figure class="about-media">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="唯美摄影专家在山间拍摄的星空与风光作品" loading="lazy">
+          <figcaption>山海外景 · 唯美风光摄影中的光比控制</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 拍摄项目 -->
+  <section id="service" aria-labelledby="service-title" style="background:#fff;border-block:1px solid var(--c-line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">SERVICES</span>
+        <h2 id="service-title">唯美摄影拍摄项目</h2>
+        <p>覆盖人像写真、情侣纪念、风光跟拍与家庭记录，按需求组合场景、服装与时长。</p>
+      </div>
+      <div class="svc-grid">
+        <article class="svc-card">
+          <figure><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=720&q=70" alt="唯美摄影专家拍摄的都市女性人像写真" loading="lazy"></figure>
+          <div class="svc-body">
+            <h3>都市人像写真</h3>
+            <p>以街头、咖啡馆与老建筑为背景，用自然侧光刻画面部轮廓，适合个人形象更新与纪念拍摄。</p>
+            <span class="tag">自然光</span><span class="tag">情绪引导</span>
+            <div class="svc-meta"><span class="price">¥ 1,680 起 <small>/ 3 小时</small></span><a href="#contact">预约</a></div>
+          </div>
+        </article>
+        <article class="svc-card">
+          <figure><img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=720&q=70" alt="唯美摄影专家为情侣拍摄的海边纪念照" loading="lazy"></figure>
+          <div class="svc-body">
+            <h3>情侣纪念影像</h3>
+            <p>从牵手步态到并肩剪影，用叙事式分镜记录两人相处的节奏，注重自然互动而非摆拍。</p>
+            <span class="tag">分镜叙事</span><span class="tag">外景</span>
+            <div class="svc-meta"><span class="price">¥ 2,380 起 <small>/ 半天</small></span><a href="#contact">预约</a></div>
+          </div>
+        </article>
+        <article class="svc-card">
+          <figure><img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=720&q=70" alt="唯美摄影专家拍摄的晨雾山林风光作品" loading="lazy"></figure>
+          <div class="svc-body">
+            <h3>唯美风光跟拍</h3>
+            <p>把握日出日落与雾气变化，跟随旅行节奏完成风光与人物结合的画面，适合旅拍与内容创作。</p>
+            <span class="tag">黄金时刻</span><span class="tag">旅拍</span>
+            <div class="svc-meta"><span class="price">¥ 2,980 起 <small>/ 天</small></span><a href="#contact">预约</a></div>
+          </div>
+        </article>
+        <article class="svc-card">
+          <figure><img src="https://images.unsplash.com/photo-1476703993599-0035a21b17a9?auto=format&fit=crop&w=720&q=70" alt="唯美摄影专家记录的家庭生活瞬间" loading="lazy"></figure>
+          <div class="svc-body">
+            <h3>家庭日常记录</h3>
+            <p>在熟悉的居所或公园完成轻松拍摄，捕捉家人之间的真实互动，适合纪念日与成长节点。</p>
+            <span class="tag">生活流</span><span class="tag">亲子</span>
+            <div class="svc-meta"><span class="price">¥ 1,280 起 <small>/ 2 小时</small></span><a href="#contact">预约</a></div>
+          </div>
+        </article>
+        <article class="svc-card">
+          <figure><img src="https://images.unsplash.com/photo-1493863641943-9b68992a8d07?auto=format&fit=crop&w=720&q=70" alt="唯美摄影专家拍摄的婚礼现场唯美细节" loading="lazy"></figure>
+          <div class="svc-body">
+            <h3>婚礼纪实跟拍</h3>
+            <p>从清晨准备到晚间仪式，以纪实为主、摆拍为辅的方式，完整保留现场的情绪与细节。</p>
+            <span class="tag">全程记录</span><span class="tag">细节</span>
+            <div class="svc-meta"><span class="price">¥ 5,600 起 <small>/ 全天</small></span><a href="#contact">预约</a></div>
+          </div>
+        </article>
+        <article class="svc-card">
+          <figure><img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=720&q=70" alt="唯美摄影专家的相机与镜头特写" loading="lazy"></figure>
+          <div class="svc-body">
+            <h3>后期精修与排版</h3>
+            <p>提供肤色还原、氛围调色与画册排版服务，适合需要统一视觉风格的个人与小型品牌。</p>
+            <span class="tag">调色</span><span class="tag">画册</span>
+            <div class="svc-meta"><span class="price">¥ 380 起 <small>/ 组</small></span><a href="#contact">预约</a></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作品筛选 -->
+  <section id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">GALLERY</span>
+        <h2 id="works-title">唯美摄影作品鉴赏</h2>
+        <p>按主题筛选，查看不同类型的唯美摄影作品。点击标签即可前端即时过滤。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="作品主题筛选">
+        <button class="active" data-filter="all">全部作品</button>
+        <button data-filter="portrait">人像写真</button>
+        <button data-filter="couple">情侣纪念</button>
+        <button data-filter="landscape">风光旅拍</button>
+        <button data-filter="family">家庭记录</button>
+      </div>
+      <div class="work-grid" id="workGrid">
+        <figure class="work-item" data-cat="portrait">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=720&q=70" alt="唯美摄影专家拍摄的侧光人像写真" loading="lazy">
+          <figcaption class="work-cap"><h3>侧光里的她</h3><span>人像写真 · 城市午后</span></figcaption>
+        </figure>
+        <figure class="work-item" data-cat="couple">
+          <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=720&q=70" alt="唯美摄影专家拍摄的情侣并肩海边剪影" loading="lazy">
+          <figcaption class="work-cap"><h3>并肩看海</h3><span>情侣纪念 · 海岸黄昏</span></figcaption>
+        </figure>
+        <figure class="work-item" data-cat="landscape">
+          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=720&q=70" alt="唯美摄影专家拍摄的雪山与云海风光" loading="lazy">
+          <figcaption class="work-cap"><h3>云海之上</h3><span>风光旅拍 · 高原清晨</span></figcaption>
+        </figure>
+        <figure class="work-item" data-cat="portrait">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=720&q=70" alt="唯美摄影专家拍摄的自然光人像特写" loading="lazy">
+          <figcaption class="work-cap"><h3>窗边的呼吸</h3><span>人像写真 · 室内自然光</span></figcaption>
+        </figure>
+        <figure class="work-item" data-cat="family">
+          <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=720&q=70" alt="唯美摄影专家记录的家庭草地互动场景" loading="lazy">
+          <figcaption class="work-cap"><h3>草地上的下午</h3><span>家庭记录 · 公园生活流</span></figcaption>
+        </figure>
+        <figure class="work-item" data-cat="landscape">
+          <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=720&q=70" alt="唯美摄影专家拍摄的日落山脊剪影风光" loading="lazy">
+          <figcaption class="work-cap"><h3>落日归途</h3><span>风光旅拍 · 山脊光线</span></figcaption>
+        </figure>
+        <figure class="work-item" data-cat="couple">
+          <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=720&q=70" alt="唯美摄影专家拍摄的情侣城市街头散步" loading="lazy">
+          <figcaption class="work-cap"><h3>走过三条街</h3><span>情侣纪念 · 城市漫步</span></figcaption>
+        </figure>
+        <figure class="work-item" data-cat="portrait">
+          <img src="https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?auto=format&fit=crop&w=720&q=70" alt="唯美摄影专家拍摄的女性逆光轮廓人像" loading="lazy">
+          <figcaption class="work-cap"><h3>逆光轮廓</h3><span>人像写真 · 傍晚草坪</span></figcaption>
+        </figure>
+        <figure class="work-item" data-cat="family">
+          <img src="https://images.unsplash.com/photo-1542037104857-ffbb0b9155fb?auto=format&fit=crop&w=720&q=70" alt="唯美摄影专家拍摄的家中亲子日常画面" loading="lazy">
+          <figcaption class="work-cap"><h3>窗台边的笑声</h3><span>家庭记录 · 居家日常</span></figcaption>
+        </figure>
+        <div class="work-empty" id="workEmpty" hidden>该主题下的作品正在整理中，欢迎查看其他分类。</div>
+      </div>
+      <div class="actions-row">
+        <button class="act-btn" data-like="work"><span class="like-num">562</span> 喜欢这组作品</button>
+        <button class="act-btn" data-fav>☆ 收藏作品集</button>
+        <button class="act-btn" data-copy>复制作品集链接</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 团队 -->
+  <section id="team" aria-labelledby="team-title" style="background:#fff;border-block:1px solid var(--c-line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">TEAM</span>
+        <h2 id="team-title">唯美摄影专家团队</h2>
+        <p>主摄、副摄与后期各司其职，让每一次拍摄都有稳定的审美输出。</p>
+      </div>
+      <div class="team-grid">
+        <article class="team-card">
+          <div class="avatars"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=70" alt="1000唯美摄影专家首席摄影师林照" loading="lazy"></div>
+          <h3>林照</h3>
+          <div class="role">首席摄影师</div>
+          <p>擅长自然光人像与情绪叙事，偏好在清晨与傍晚完成主要拍摄。</p>
+          <button class="bio-btn" data-bio="林照，首席摄影师。十二年人像与旅拍经验，主张以舒适节奏换取自然表情，作品多以柔和光影与真实肤色见长。">查看简介</button>
+        </article>
+        <article class="team-card">
+          <div class="avatars"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=70" alt="1000唯美摄影专家风光摄影师苏晚" loading="lazy"></div>
+          <h3>苏晚</h3>
+          <div class="role">风光摄影师</div>
+          <p>专注山海与城市天际线，对光线时间窗口有精确的预判。</p>
+          <button class="bio-btn" data-bio="苏晚，风光摄影师。长期记录海岸线与高原光影，擅长在有限时间窗内完成风光与人物同框的构图。">查看简介</button>
+        </article>
+        <article class="team-card">
+          <div class="avatars"><img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=200&q=70" alt="1000唯美摄影专家后期修图师陈屿" loading="lazy"></div>
+          <h3>陈屿</h3>
+          <div class="role">后期修图师</div>
+          <p>坚持肤色自然与质感真实，负责画册排版与统一色调输出。</p>
+          <button class="bio-btn" data-bio="陈屿，后期修图师。以自然肤色还原为基础，负责唯美摄影专家全部客片的调色与画册排版。">查看简介</button>
+        </article>
+        <article class="team-card">
+          <div class="avatars"><img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=200&q=70" alt="1000唯美摄影专家造型指导顾清" loading="lazy"></div>
+          <h3>顾清</h3>
+          <div class="role">造型指导</div>
+          <p>根据场景与肤色搭配服装与妆造，让画面层次干净耐看。</p>
+          <button class="bio-btn" data-bio="顾清，造型指导。负责拍摄前的服装与妆造方案，强调与场景光线协调的低饱和搭配。">查看简介</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 影像手记 -->
+  <section id="journal" aria-labelledby="journal-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">JOURNAL</span>
+        <h2 id="journal-title">唯美摄影影像手记</h2>
+        <p>记录拍摄现场的光线变化、器材心得与选片思路，帮助你更好地准备一次拍摄。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <div class="date">2026.11.18</div>
+          <h3>冬日人像如何在弱光中保持清透肤色</h3>
+          <p>冬季日照角度低，色温偏冷。我们通常会提前半小时到达场地，观察逆光方向的反射面，用浅色墙面或薄雾补足面部亮度，从而在不依赖强补光的情况下保持肌肤质感。</p>
+          <a class="more" href="#contact">了解拍摄要点 →</a>
+        </article>
+        <article class="news-card">
+          <div class="date">2026.10.30</div>
+          <h3>海岸线旅拍的时间窗口与潮汐配合</h3>
+          <p>海边拍摄最关键的是退潮后的湿沙反光。结合日落前四十分钟的时间窗，可以让天空与沙滩形成统一的暖色反射，人物只需简单的站姿就能获得干净的轮廓。</p>
+          <a class="more" href="#contact">咨询旅拍排期 →</a>
+        </article>
+        <article class="news-card">
+          <div class="date">2026.09.22</div>
+          <h3>选片不是删照片，而是重建叙事顺序</h3>
+          <p>面对一整组唯美摄影作品，我们会优先保留情绪连贯的片段：从进入场景到逐渐放松，再到自然流露的瞬间，最后以留白结尾，让整组照片像一段可以回看的短片。</p>
+          <a class="more" href="#works">查看对应作品 →</a>
+        </article>
+      </div>
+      <div class="actions-row">
+        <button class="act-btn" data-like="journal"><span class="like-num">204</span> 文章有帮助</button>
+        <button class="act-btn" data-fav>☆ 收藏手记</button>
+        <button class="act-btn" data-share>分享给朋友</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 评价 -->
+  <section id="reviews" aria-labelledby="reviews-title" style="background:#fff;border-block:1px solid var(--c-line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">VOICES</span>
+        <h2 id="reviews-title">客片反馈与真实感受</h2>
+        <p>来自不同主题拍摄的真实反馈，帮助我们持续调整拍摄节奏与服务细节。</p>
+      </div>
+      <div class="review-grid">
+        <article class="review-card">
+          <p>第一次拍人像写真，原本很担心镜头感不足。摄影师在整个过程中只做了很少的指导，更多是聊天和等待，最后拿到照片时发现表情特别自然，光线也很柔和。</p>
+          <div class="review-user"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&q=70" alt="人像写真客户周女士" loading="lazy"><div><b>周女士</b><span>都市人像写真</span></div></div>
+        </article>
+        <article class="review-card">
+          <p>情侣纪念拍的是海边黄昏，时间安排得很准，潮水刚好退到合适的位置。整组照片色调统一，后期没有过度磨皮，保留了我们原本的样子。</p>
+          <div class="review-user"><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=70" alt="情侣纪念客户李先生" loading="lazy"><div><b>李先生</b><span>情侣纪念影像</span></div></div>
+        </article>
+        <article class="review-card">
+          <p>家庭日常记录拍在自家客厅，孩子一直跑来跑去。摄影师很有耐心，跟着拍了一个下午，最后留下的都是真实的笑声，比摆拍更值得收藏。</p>
+          <div class="review-user"><img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=100&q=70" alt="家庭记录客户陈女士" loading="lazy"><div><b>陈女士</b><span>家庭日常记录</span></div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head" style="text-align:center;margin:0 auto 2.2rem">
+        <span class="sec-eyebrow">FAQ</span>
+        <h2 id="faq-title">关于唯美摄影的常见问答</h2>
+        <p>预约、服装、天气与交付相关的问题，先在这里找到答案。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">拍摄前需要准备什么？<span class="ico">+</span></button>
+          <div class="faq-a"><p>建议提前一周与造型指导沟通服装方向，准备一到两套与场景协调的低饱和衣物。拍摄前一天保证休息，避免大量饮水导致面部浮肿，其余由团队准备。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">遇到下雨或天气突变怎么办？<span class="ico">+</span></button>
+          <div class="faq-a"><p>户外拍摄会提前关注天气，若当天出现持续降雨，可免费改期一次；若只是短时阵雨，我们会调整拍摄顺序，优先完成室内与廊下场景，再等待雨停后的柔光。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">唯美摄影后期会过度修图吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>我们以自然肤色和真实质感为原则，只处理临时瑕疵与光线问题，不做大幅度改变脸型的处理。若你有特别需求，可在选片时提出，修图师会单独标注。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">交付周期大概是多久？<span class="ico">+</span></button>
+          <div class="faq-a"><p>常规人像与家庭记录在拍摄后五到七个工作日交付精修片，旅拍与婚礼纪实因数量较多，一般在十到十五个工作日完成，期间可查看初选预览。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以指定摄影师或拍摄地点吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>可以。预约时说明希望的主摄与场景类型，我们会根据档期协调。若地点较远，会额外核算交通与时间成本，并在确认前提供完整报价。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 预约 -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="contact-title">预约一次属于你的唯美摄影</h2>
+          <p>留下联系方式与拍摄意向，我们会在一个工作日内回复档期与完整报价。也可以直接前往工作室，看看不同主题的实体样片。</p>
+          <form class="sub-form" id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="请输入邮箱，接收拍摄方案" aria-label="邮箱地址" required>
+            <button type="submit">获取拍摄方案</button>
+          </form>
+          <p class="sub-feedback" id="subFeedback" role="status" aria-live="polite"></p>
+          <div class="actions-row">
+            <button class="act-btn" data-copy style="border-color:rgba(255,255,255,.5);color:#fff;background:transparent">复制本站链接</button>
+            <button class="act-btn" data-share style="border-color:rgba(255,255,255,.5);color:#fff;background:transparent">分享给朋友</button>
+          </div>
+        </div>
+        <figure class="cta-media">
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=760&q=70" alt="唯美摄影专家工作室内景与相机设备" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo"><span class="logo-mark">1000</span><b>唯美摄影专家</b></div>
+        <p>1000唯美摄影专家，专注人像写真与唯美风光摄影，以自然光和真实情绪记录值得被记住的瞬间。</p>
+      </div>
+      <div>
+        <h3>拍摄服务</h3>
+        <ul class="foot-links">
+          <li><a href="#service">都市人像写真</a></li>
+          <li><a href="#service">情侣纪念影像</a></li>
+          <li><a href="#service">唯美风光跟拍</a></li>
+          <li><a href="#service">家庭日常记录</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解我们</h3>
+        <ul class="foot-links">
+          <li><a href="#about">关于团队</a></li>
+          <li><a href="#works">作品鉴赏</a></li>
+          <li><a href="#journal">影像手记</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系工作室</h3>
+        <ul class="foot-contact">
+          <li>预约邮箱：hello@weimei1000.example</li>
+          <li>工作时间：10:00 – 19:00（周一至周日）</li>
+          <li>外景范围：城市周边 60 公里内</li>
+          <li><a href="#contact">在线留下联系方式</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 1000唯美摄影专家 · 保留所有权利</span>
+      <span>唯美摄影专家 · 人像写真 · 风光摄影 · 影像记录</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-mask" id="modalMask" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">摄影师简介</h3>
+    <p id="modalBody"></p>
+    <button class="close-modal" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* 移动端导航 */
+  var menuBtn = document.getElementById('menuBtn');
+  var mainNav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        var n = btn.querySelector('.like-num');
+        n.textContent = parseInt(n.textContent,10) - 1;
+      } else {
+        btn.classList.add('on');
+        var m = btn.querySelector('.like-num');
+        m.textContent = parseInt(m.textContent,10) + 1;
+        showToast('感谢你的认可，已记录这次点赞');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏作品集';
+      showToast(on ? '已加入收藏，可在浏览器中查看' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给朋友');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('链接已复制，可分享给朋友'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', copyLink);
+  });
+
+  /* 分享提示 */
+  document.querySelectorAll('[data-share]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(navigator.share){
+        navigator.share({title:'1000唯美摄影专家', text:'人像写真与唯美风光摄影', url:window.location.href})
+          .catch(function(){});
+      } else {
+        showToast('可复制链接后分享给朋友');
+      }
+    });
+  });
+
+  /* 作品筛选 */
+  var filterBtns = document.querySelectorAll('.filter-bar button');
+  var workItems = document.querySelectorAll('.work-item');
+  var workEmpty = document.getElementById('workEmpty');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      var cat = btn.getAttribute('data-filter');
+      var visible = 0;
+      workItems.forEach(function(item){
+        var match = (cat === 'all' || item.getAttribute('data-cat') === cat);
+        item.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      workEmpty.hidden = visible > 0;
+    });
+  });
+
+  /* FAQ 手风琴 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var panel = item.querySelector('.faq-a');
+      var open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = null;
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!open){
+        item.classList.add('open');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 作者信息弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+  document.querySelectorAll('[data-bio]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      modalBody.textContent = btn.getAttribute('data-bio');
+      modalMask.classList.add('show');
+      modalMask.setAttribute('aria-hidden','false');
+      modalClose.focus();
+    });
+  });
+  function closeModal(){
+    modalMask.classList.remove('show');
+    modalMask.setAttribute('aria-hidden','true');
+  }
+  modalClose.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subFeedback = document.getElementById('subFeedback');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = subEmail.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){
+      subFeedback.textContent = '请输入有效的邮箱地址，方便我们发送拍摄方案。';
+      subEmail.focus();
+      return;
+    }
+    subFeedback.textContent = '已收到，我们会在一个工作日内把拍摄方案发送到 ' + val;
+    subEmail.value = '';
+    showToast('预约信息已提交');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "1000唯美摄影专家",
+  "alternateName": "唯美摄影专家",
+  "description": "1000唯美摄影专家专注人像写真与唯美风光摄影，提供定制拍摄、选片修图、外景跟拍与作品赏析。",
+  "url": "https://www.weimei1000.example",
+  "email": "hello@weimei1000.example",
+  "areaServed": "CN",
+  "knowsAbout": ["唯美摄影", "人像写真", "风光摄影", "情侣纪念照", "家庭记录"],
+  "makesOffer": [
+    {"@type":"Offer","name":"都市人像写真","price":"1680","priceCurrency":"CNY"},
+    {"@type":"Offer","name":"情侣纪念影像","price":"2380","priceCurrency":"CNY"},
+    {"@type":"Offer","name":"唯美风光跟拍","price":"2980","priceCurrency":"CNY"}
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "128"
+  }
+}
+</script>
+</body>
+</html>
